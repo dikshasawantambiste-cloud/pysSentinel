@@ -1,0 +1,42 @@
+[
+    {
+        "date": "2027-01-01 21:30:33",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space is 62.51%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "Folder size is 0.02 MB"
+            },
+            {
+                "name": "Large File",
+                "status": "OK",
+                "detail": "No large files found"
+            }
+        ]
+    },
+    {
+        "date": "2027-01-01 21:41:06",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "WARN",
+                "detail": "Free space is 62.51%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "Folder size is 0.02 MB"
+            },
+            {
+                "name": "Large File",
+                "status": "OK",
+                "detail": "No large files found"
+            }
+        ]
+    }
+]
